@@ -1,0 +1,4 @@
+Species,n,mean_sepal_len,mean_petal_len,sd_petal_len,petal_area_mean
+setosa,50,5.006,1.462,0.17366399648018405,0.36560000000000004
+versicolor,50,5.936,4.26,0.46991097723995806,5.7204
+virginica,50,6.588,5.552,0.5518946956639835,11.2962
